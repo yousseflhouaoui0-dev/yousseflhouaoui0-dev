@@ -4,17 +4,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;React+%7C+Node.js+%7C+Laravel;Always+learning%2C+always+building" />
 </p>
 
-## `whoami`
+## 👨‍💻 About me
 
-```js
-const youssef = {
-  role: "Full-Stack Developer",
-  frontend: ["HTML", "CSS", "JavaScript", "React"],
-  backend: ["Node.js", "PHP", "Laravel"],
-  databases: ["SQL", "MySQL", "NoSQL"],
-  openTo: "Collaboration",
-};
-```
+| | |
+|---|---|
+| 💼 **Role** | Full-Stack Developer |
+| 🎨 **Frontend** | HTML · CSS · JavaScript · React |
+| ⚙️ **Backend** | Node.js · PHP · Laravel |
+| 🗄️ **Databases** | SQL · MySQL · NoSQL |
+| 🤝 **Open to** | Collaboration |
 
 ## 🛠️ Tech Stack
 
